@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+# Keep the trained model out of git; it is rebuilt by `python -m src.train`
+models/churn_pipeline.joblib
